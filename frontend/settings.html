@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="header">
+
+        <div class="logo">
+            ⚙️
+        </div>
+
+        <h1>
+            Settings
+        </h1>
+
+        <p>
+            Manage system preferences
+        </p>
+
+    </div>
+
+
+
+    <!-- Printer Settings -->
+
+    <div class="card">
+
+        <h3>
+            🖨 Printer
+        </h3>
+
+
+        <div class="setting-item">
+
+            <div class="setting-title">
+                Printer Status
+            </div>
+
+            <div class="setting-description">
+                🟢 Connected
+            </div>
+
+        </div>
+
+
+
+        <div class="setting-item">
+
+            <div class="setting-title">
+                Paper Width
+            </div>
+
+            <div class="setting-description">
+                58 mm Thermal Printer
+            </div>
+
+        </div>
+
+
+        <br>
+
+
+        <button class="btn btn-primary">
+
+            Test Print
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- Slip Settings -->
+
+    <div class="card">
+
+        <h3>
+            🧾 Slip Settings
+        </h3>
+
+
+
+        <div class="setting-item">
+
+            <div class="setting-title">
+                Slip Title
+            </div>
+
+
+            <input 
+                class="input"
+                value="Voter Slip"
+            >
+
+        </div>
+
+
+
+        <div class="setting-item">
+
+
+            <div class="setting-title">
+                Print Logo
+            </div>
+
+
+            <br>
+
+
+            <label>
+                <input type="radio" name="logo">
+                No Logo
+            </label>
+
+
+            <br><br>
+
+
+            <label>
+                <input type="radio" name="logo">
+                Custom Logo
+            </label>
+
+
+            <br><br>
+
+
+            <input 
+                type="file"
+                accept="image/*"
+            >
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- Database -->
+
+    <div class="card">
+
+
+        <h3>
+            🗄 Database
+        </h3>
+
+
+
+        <div class="detail-row">
+
+            <span class="detail-label">
+                Total Records
+            </span>
+
+
+            <span class="detail-value">
+                0
+            </span>
+
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <span class="detail-label">
+                Last Import
+            </span>
+
+
+            <span class="detail-value">
+                Not Available
+            </span>
+
+
+        </div>
+
+
+
+        <br>
+
+
+        <button class="btn btn-primary">
+
+            Import New PDF
+
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <!-- About -->
+
+    <div class="card">
+
+
+        <h3>
+            ℹ️ About
+        </h3>
+
+
+        <br>
+
+
+        <p style="color:#6b7280">
+
+            Voter Slip System<br>
+            Version 1.0<br>
+            Node.js + MySQL
+
+        </p>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<div class="bottom-nav">
+
+
+    <a href="index.html" class="nav-item">
+
+        <span class="nav-icon">
+            🔍
+        </span>
+
+        Search
+
+    </a>
+
+
+
+    <a href="import.html" class="nav-item">
+
+        <span class="nav-icon">
+            📄
+        </span>
+
+        Import
+
+    </a>
+
+
+
+    <a href="settings.html" class="nav-item active">
+
+        <span class="nav-icon">
+            ⚙️
+        </span>
+
+        Settings
+
+    </a>
+
+
+</div>
+
+
+
+
+<script src="js/settings.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Import PDF</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="header">
+
+        <div class="logo">
+            📄
+        </div>
+
+        <h1>
+            Import Electoral Roll
+        </h1>
+
+        <p>
+            Upload Election Commission PDF
+        </p>
+
+    </div>
+
+
+
+    <div class="card">
+
+
+        <div class="upload-box">
+
+
+            <h3>
+                Select PDF File
+            </h3>
+
+
+            <input 
+                type="file"
+                id="pdfFile"
+                accept=".pdf"
+            >
+
+
+        </div>
+
+
+        <br>
+
+
+        <button 
+            class="btn btn-primary"
+            onclick="uploadPDF()"
+        >
+
+            📤 Import PDF
+
+        </button>
+
+
+    </div>
+
+
+
+
+    <div class="card">
+
+
+        <h3>
+            Import Status
+        </h3>
+
+
+        <br>
+
+
+        <div class="detail-row">
+
+            <span class="detail-label">
+                Status
+            </span>
+
+            <span 
+                class="detail-value"
+                id="status"
+            >
+                Waiting
+            </span>
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <span class="detail-label">
+                Records Imported
+            </span>
+
+            <span 
+                class="detail-value"
+                id="records"
+            >
+                0
+            </span>
+
+        </div>
+
+
+
+        <div class="progress">
+
+            <div 
+                class="progress-bar"
+                id="progressBar"
+            ></div>
+
+        </div>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+<div class="bottom-nav">
+
+
+    <a href="index.html" class="nav-item">
+
+        <span class="nav-icon">
+            🔍
+        </span>
+
+        Search
+
+    </a>
+
+
+
+    <a href="import.html" class="nav-item active">
+
+        <span class="nav-icon">
+            📄
+        </span>
+
+        Import
+
+    </a>
+
+
+
+    <a href="settings.html" class="nav-item">
+
+        <span class="nav-icon">
+            ⚙️
+        </span>
+
+        Settings
+
+    </a>
+
+
+</div>
+
+
+
+<script src="js/import.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Slip System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="logo">
+
+            <img src="images/BJP_LOGO.jpg" alt="Logo">
+
+        </div>
+
+        <h1>BHARATIYA JANATA PARTY</h1>
+
+    </div>
+
+
+    <!-- Search Card -->
+
+    <div class="card">
+
+        <h2 class="card-title">
+            Search Voter
+        </h2>
+
+        <p class="card-subtitle">
+            Enter the EPIC Number
+        </p>
+
+        <div class="input-group">
+
+            <label for="epicInput">
+                  EPIC Number
+            </label>
+
+            <input
+                id="epicInput"
+                class="input"
+                type="text"
+                placeholder="Enter EPIC Number"
+                autocomplete="off"
+            >
+
+        </div>
+
+        <button
+            class="btn btn-primary"
+            onclick="searchVoter()"
+        >
+
+            🔍 Search Voter
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/search.js"></script>
+
+</body>
+
+</html>

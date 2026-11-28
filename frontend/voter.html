@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="logo">
+
+            <img src="images/BJP_LOGO.jpg" alt="Logo">
+
+        </div>
+
+        <h1>Voter Details</h1>
+
+        <p>Verified Voter Information</p>
+
+    </div>
+
+
+
+    <!-- Voter Card -->
+
+    <div class="card">
+
+        <h2 class="card-title">
+            👤 Voter Information
+        </h2>
+
+        <p class="card-subtitle">
+            Electoral Roll Details
+        </p>
+
+
+        <div class="detail-row">
+
+            <div class="detail-label">
+                EPIC Number
+            </div>
+
+            <div class="detail-value" id="epic">
+                -
+            </div>
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <div class="detail-label">
+                Name
+            </div>
+
+            <div class="detail-value" id="name">
+                -
+            </div>
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <div class="detail-label">
+                Father / Husband
+            </div>
+
+            <div class="detail-value" id="father">
+                -
+            </div>
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <div class="detail-label">
+                House Number
+            </div>
+
+            <div class="detail-value" id="house">
+                -
+            </div>
+
+        </div>
+
+
+
+        <div class="detail-row two-column">
+
+            <div>
+
+                <div class="detail-label">
+                    Age
+                </div>
+
+                <div class="detail-value" id="age">
+                    -
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="detail-label">
+                    Gender
+                </div>
+
+                <div class="detail-value" id="gender">
+                    -
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="detail-row">
+
+            <div class="detail-label">
+                Serial Number
+            </div>
+
+            <div class="detail-value" id="serial">
+                -
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="action-buttons">
+
+        <button
+    class="btn btn-print"
+    onclick="openPrint()"
+>
+    🖨 Print Slip
+</button>
+
+
+        <button
+            class="btn btn-back"
+            onclick="goBack()"
+        >
+
+            ← Back
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/voter.js"></script>
+
+</body>
+
+</html>
