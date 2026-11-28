@@ -1,38 +1,31 @@
 const mysql = require("mysql2");
 
 
-const db = mysql.createPool({
+const db = mysql.createConnection({
 
-    host: "localhost",
+    host: "gondola.proxy.rlwy.net",
 
     user: "root",
 
-    password: "Rohith!25112008",
+    password: "skWMyLOLcdlJIqXlPSSSFvtqTXvNLNrr",
 
-    database: "tdp_voter_slip",
+    database: "railway",
 
-    waitForConnections: true,
-
-    connectionLimit: 10,
-
-    queueLimit: 0
+    port : 42902
 
 });
 
 
 
-db.getConnection((err, connection) => {
+db.connect((err) => {
 
     if (err) {
 
         console.log("❌ Database Connection Failed");
-        console.log(err);
 
     } else {
 
-        console.log("✅ MySQL Pool Connected Successfully");
-
-        connection.release();
+        console.log("✅ MySQL Connection Established Successfully");
 
     }
 
