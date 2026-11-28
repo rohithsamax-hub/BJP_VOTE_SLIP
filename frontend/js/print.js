@@ -13,7 +13,7 @@ async function loadSlip() {
 
     try {
 
-        const response = await fetch(`http://localhost:5000/api/voters/search/${epic}`);
+        const response = await fetch(`http://bjp-voter-backend.onrender.com/api/voters/search/${epic}`);
 
         const result = await response.json();
 
