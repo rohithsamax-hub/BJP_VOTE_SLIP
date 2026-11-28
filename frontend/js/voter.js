@@ -18,7 +18,7 @@ async function loadVoter() {
 
     try {
 
-        const url = `http://bjp-voter-backend.onrender.com/api/voters/search/${epic}`;
+        const url = `https://bjp-voter-backend.onrender.com/api/voters/search/${epic}`;
 
         console.log("API URL:", url);
 

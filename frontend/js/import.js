@@ -37,7 +37,7 @@ async function uploadPDF(){
 
 
         const response = await fetch(
-            "http://bjp-voter-backend.onrender.com/api/import/pdf",
+            "https://bjp-voter-backend.onrender.com/api/import/pdf",
             {
                 method:"POST",
                 body:formData
