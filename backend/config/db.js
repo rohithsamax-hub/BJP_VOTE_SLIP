@@ -1,27 +1,25 @@
 const mysql = require("mysql2");
 
-
 const db = mysql.createConnection({
 
-    host: "gondola.proxy.rlwy.net",
+    host: process.env.MYSQLHOST,
 
-    user: "root",
+    user: process.env.MYSQLUSER,
 
-    password: "skWMyLOLcdlJIqXlPSSSFvtqTXvNLNrr",
+    password: process.env.MYSQLPASSWORD,
 
-    database: "railway",
+    database: process.env.MYSQLDATABASE,
 
-    port : 42902
+    port: process.env.MYSQLPORT
 
 });
-
 
 
 db.connect((err) => {
 
     if (err) {
 
-        console.log("❌ Database Connection Failed");
+        console.log("❌ Database Connection Failed", err);
 
     } else {
 
@@ -30,7 +28,6 @@ db.connect((err) => {
     }
 
 });
-
 
 
 module.exports = db;
